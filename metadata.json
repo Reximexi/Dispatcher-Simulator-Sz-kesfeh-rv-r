@@ -1,0 +1,6 @@
+{
+  "name": "Székesfehérvár Forgalmi Irányítás",
+  "description": "Valósághű magyar vasúti forgalmi szolgálattevő játék Székesfehérvár vasútállomás torzított helyszínrajzával és menetrend szerinti irányítással.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
